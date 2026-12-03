@@ -1,0 +1,12 @@
+{
+  "name": "Verbale di prelievo e accettazione campioni",
+  "short_name": "Verbale campo",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#fafbfc",
+  "theme_color": "#1f5f7a",
+  "lang": "it",
+  "icons": [{ "src": "icona.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
