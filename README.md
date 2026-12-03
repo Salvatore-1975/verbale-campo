@@ -39,3 +39,16 @@ Per installarla («Aggiungi a schermata Home») e usarla offline l'app va servit
 **HTTPS** da un indirizzo stabile; la prima apertura richiede la rete, poi lavora anche
 senza. In sviluppo: `python -m http.server 8765` in questa cartella e
 `http://localhost:8765`.
+
+Indirizzo pubblicato (GitHub Pages, repository pubblico `Salvatore-1975/verbale-campo`):
+**https://salvatore-1975.github.io/verbale-campo/**
+
+### Aggiornare l'app pubblicata
+
+Su questo notebook Smart App Control blocca `libcurl-4.dll` di Git, quindi `git push`
+non funziona. Si carica con le API di GitHub attraverso `gh` (dopo aver fatto il commit
+e cambiato `VERSIONE` in `sw.js`):
+
+```powershell
+.\pubblica.ps1 -Cartella C:\Progetti\verbale-campo -Repo Salvatore-1975/verbale-campo -Messaggio "descrizione della modifica"
+```
